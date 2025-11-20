@@ -5,7 +5,7 @@ from tqdm import tqdm
 import argparse
 
 # --- Configuration ---
-MODEL_PATH = 'best.pt'
+MODEL_PATH = '/home/Sauravc/workspace/SubmittedZIP/v1/Dock/OF/best.pt'
 # ---------------------
 
 def parse_args():
